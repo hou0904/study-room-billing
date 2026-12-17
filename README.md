@@ -94,5 +94,3 @@ study-room-billing/
 ├── README.md     # 项目说明
 └── design.pdf    # 对象-指针关系图与简答题（1 页）
 ```
-
-> （注：部分内容由豆包 AI 生成）
